@@ -1,0 +1,13 @@
+__pycache__/
+*.log
+*.err
+models/
+*.parquet
+samples*.json
+trace.json
+*-env/
+tools/
+uvcache/
+*.pid
+
+trace512.json
